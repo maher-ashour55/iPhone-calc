@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8" />
+  <title>iPhone Calculator</title>
+  <style>
+
+    body {
+      background-color: #000000;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      font-family: Arial, sans-serif;
+      margin: 0;
+    }
+
+    form {
+      background-color: #1c1c1c;
+      border-radius: 40px;
+      padding: 28px 20px 20px 20px;
+      width: 320px;
+    }
+
+    input[type="text"] {
+      width: 100%;
+      height: 120px;
+      background-color: #000000;
+      color: #ffffff;
+      font-size: 52px;
+      font-weight: 300;
+      text-align: right;
+      border: none;
+      border-radius: 16px;
+      padding: 20px 18px 10px 18px;
+      margin-bottom: 18px;
+      box-sizing: border-box;
+      outline: none;
+      box-shadow: 
+            0 0 10px rgba(255, 159, 10, 0.4),
+            0 0 20px rgba(255, 159, 10, 0.2);
+    }
+
+    section {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 6px;
+    }
+
+    input[type="button"] {
+      width: 100%;
+      height: 70px;
+      border-radius: 50%;
+      border: none;
+      font-size: 22px;
+      cursor: pointer;
+      justify-self: center;
+
+      transition: all 0.5s ease;
+    }
+
+    input.gray {
+      background-color: #a5a5a5;
+      color: #000000;
+      font-size: 20px;
+      font-weight: bold;
+    }
+
+    input.gray:hover {
+      background-color: #d4d4d4;
+      transform: scale(1.1);
+      box-shadow: 0 0 10px #a5a5a5,
+                  0 0 22px #a5a5a5,
+                  0 0 38px #a5a5a5;
+    }
+
+    input.orange {
+      background-color: #ff9f0a;
+      color: #ffffff;
+      font-size: 28px;
+    }
+
+    input.orange:hover {
+      background-color: #ffbe57;
+      transform: scale(1.1);
+      box-shadow: 0 0 10px #ff9f0a,
+                  0 0 24px #ff9f0a,
+                  0 0 44px #ff9f0a;
+    }
+
+    input.dark {
+      background-color: #333333;
+      color: #ffffff;
+    }
+
+    input.dark:hover {
+      background-color: #555555;
+      transform: scale(1.1);
+      box-shadow: 0 0 10px #888888,
+                  0 0 22px #666666,
+                  0 0 36px #444444;
+    }
+
+    input.zero {
+      width: 100%;
+      border-radius: 34px;
+      grid-column: span 2;
+      justify-self: stretch;
+      text-align: center;
+      font-size: 22px;
+    }
+
+    input.zero:hover {
+      background-color: #555555;
+      transform: scale(1.04);
+      box-shadow: 0 0 10px #888888,
+                  0 0 22px #666666,
+                  0 0 36px #444444;
+    }
+
+  </style>
+</head>
+<body>
+
+  <form>
+
+    <input type="text" id="screen" value="0" readonly />
+
+    <section>
+
+      <input type="button" class="gray"   value="AC"/>
+      <input type="button" class="gray"   value="+/-"/>
+      <input type="button" class="gray"   value="%"/>
+      <input type="button" class="orange" value="÷"/>
+        
+
+
+      <input type="button" class="dark"   value="7"/>
+      <input type="button" class="dark"   value="8"/>
+      <input type="button" class="dark"   value="9"/>
+      <input type="button" class="orange" value="×"/>
+
+      <input type="button" class="dark"   value="4" />
+      <input type="button" class="dark"   value="5" />
+      <input type="button" class="dark"   value="6" />
+      <input type="button" class="orange" value="−" />
+
+      <input type="button" class="dark"   value="1"/>
+      <input type="button" class="dark"   value="2"/>
+      <input type="button" class="dark"   value="3"/>
+      <input type="button" class="orange" value="+"/>
+
+      <input type="button" class="dark zero" value="0"/>
+      <input type="button" class="dark"      value="."/>
+      <input type="button" class="orange"    value="="/>
+
+    </section>
+
+  </form>
+
+</body>
+</html>
